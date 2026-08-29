@@ -150,6 +150,15 @@ a { color: inherit; text-decoration: none; }
 .footer-contact { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; color: var(--muted); font-size: 14px; }
 .footer-contact a:hover { color: var(--accent); }
 
+/* Lang toggle */
+.lang-toggle {
+  margin-left: 18px;
+  background: none; border: 1px solid var(--line); color: var(--text);
+  font-family: "Barlow Condensed", sans-serif; font-weight: 700; letter-spacing: 1px;
+  font-size: 14px; padding: 7px 14px; border-radius: 4px; cursor: pointer; transition: .2s;
+}
+.lang-toggle:hover { border-color: var(--accent); color: var(--accent); }
+
 /* Responsive */
 @media (max-width: 960px) {
   .cards, .projects { grid-template-columns: repeat(2, 1fr); }
